@@ -1,0 +1,18 @@
+A continuación se determinan las conclusiones en base a los resultados obtenidos y los requisitos indicados:
+
+*Requisito: "El escenario de la prueba al menos debe alcanzar los 20 TPS"
+
+- Se ejecutaron 20 hilos de carga en 1 segundo, no obstante el rendimiento mostrado en el informe es de 12 TPS promedio. No se cumple el requisito.
+
+*Requisito: "El tiempo de respuesta permitido es de máximo 1,5 segundos"
+
+- Después de varias ejecuciones se estimo un tiempo respuesta promedio de 1100ms. Se cumple el requisito. 
+
+*Requisito: "Tasa de error aceptable, menor al 3% del total de peticiones"
+
+- Para las pruebas realizadas se mostro un porcentaje promedio de error de 0,00%. Se cumple el requisito. 
+
+
+*Recomendación:
+
+Determinar con el proeycto/cliente si la cantidad de TPS es aceptable dentro de los estandares que manejan.
